@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+.idea/
+
+# Project Logs and Artifacts
+*.log
+*.txt
+main_v2_log.txt
+monitor_log.txt
+heartbeat_log.txt
+
+# OS Generated
+Thumbs.db
+Desktop.ini
+
+# Deployment / Configs
+control_panel_config.json
+credentials.json
+client_secret.json
+service_account.json
+# Keep demo config if useful, but ignore others
+*.json
+!demo_config.json
+
+# Archive Directory
+archive/
+
+# Large Model Files (Optional, remove if you want to track models)
+*.pt
+*.engine
+*.onnx
+
+# Node/Web (if applicable)
+node_modules/
+dist/
+build/
+.DS_Store
